@@ -1,0 +1,13 @@
+{
+  "name": "navipal-omni",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test uji.js"
+  }
+}

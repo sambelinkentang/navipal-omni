@@ -1,0 +1,211 @@
+[
+ {
+  "sku": "CONTOH-01",
+  "nama": "Pashmina Nayra Zahra viscose",
+  "jenis": "Pashmina",
+  "harga": 249999,
+  "stok": 214,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-02",
+  "nama": "Pashmina Nayra Zahra rayon voile",
+  "jenis": "Pashmina",
+  "harga": 279999,
+  "stok": 11,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-03",
+  "nama": "Segi empat Voila, Khansa, Mazaya",
+  "jenis": "Segi empat polos",
+  "harga": 199999,
+  "stok": 180,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-04",
+  "nama": "Segi empat Nazma polos",
+  "jenis": "Segi empat polos",
+  "harga": 289999,
+  "stok": 64,
+  "toko": [
+   "shopee",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-05",
+  "nama": "Azza Mandala",
+  "jenis": "Segi empat motif",
+  "harga": 154950,
+  "stok": 95,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-06",
+  "nama": "Secret Garden Dried Hydrangea",
+  "jenis": "Segi empat motif",
+  "harga": 357699,
+  "stok": 41,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-07",
+  "nama": "Garden Beauty",
+  "jenis": "Segi empat motif",
+  "harga": 357699,
+  "stok": 38,
+  "toko": [
+   "shopee",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-08",
+  "nama": "Floral Bliss Allure",
+  "jenis": "Segi empat motif",
+  "harga": 357699,
+  "stok": 29,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-09",
+  "nama": "Mariposa Sayf",
+  "jenis": "Segi empat motif",
+  "harga": 357699,
+  "stok": 33,
+  "toko": [
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-10",
+  "nama": "Mono Hexa, Mono Graph",
+  "jenis": "Segi empat monogram",
+  "harga": 363799,
+  "stok": 58,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-11",
+  "nama": "Mono Path, Mono Octo",
+  "jenis": "Segi empat monogram",
+  "harga": 363799,
+  "stok": 44,
+  "toko": [
+   "shopee",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-12",
+  "nama": "Bergo Davina instan crinkle",
+  "jenis": "Bergo",
+  "harga": 197675,
+  "stok": 46,
+  "toko": [
+   "shopee",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-13",
+  "nama": "Ciput rajut salur dua warna",
+  "jenis": "Ciput",
+  "harga": 45000,
+  "stok": 320,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-14",
+  "nama": "Mukena parasut Parliso",
+  "jenis": "Mukena",
+  "harga": 249999,
+  "stok": 0,
+  "toko": [
+   "shopee",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-15",
+  "nama": "Mukena travel dengan pouch",
+  "jenis": "Mukena",
+  "harga": 244999,
+  "stok": 52,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-16",
+  "nama": "One set Hadeeqa, Mahiera",
+  "jenis": "One set",
+  "harga": 399900,
+  "stok": 37,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-17",
+  "nama": "Gamis dan kimono",
+  "jenis": "Gamis",
+  "harga": 449999,
+  "stok": 10,
+  "toko": [
+   "shopee",
+   "tokopedia"
+  ]
+ },
+ {
+  "sku": "CONTOH-18",
+  "nama": "Tunik kimono Azalea, Sharie",
+  "jenis": "Tunik",
+  "harga": 646500,
+  "stok": 26,
+  "toko": [
+   "shopee",
+   "tiktok",
+   "tokopedia"
+  ]
+ }
+]

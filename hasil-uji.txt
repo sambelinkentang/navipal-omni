@@ -1,0 +1,32 @@
+ok 1 - alur penuh: WA, QRIS, stok, resi, sampai
+ok 2 - webhook ganda tidak dihitung dua kali
+ok 3 - webhook palsu ditolak
+ok 4 - tanpa rahasia, semua webhook tertutup
+ok 5 - stok terakhir diperebutkan 20 pembeli
+ok 6 - pesanan marketplace yang sama hanya sekali
+ok 7 - dua klik kirim hanya membuat satu resi
+ok 8 - belum dibayar tidak bisa dikirim; batal mengembalikan stok
+ok 9 - lewat batas bayar dibatalkan otomatis
+ok 10 - retur: batas jumlah, persetujuan, stok
+ok 11 - hak akses diperiksa di server
+ok 12 - akun dinonaktifkan langsung keluar; pemilik terakhir aman
+ok 13 - login: 5 kali salah dikunci, sesi habis 12 jam
+ok 14 - broadcast wajib disetujui Pemilik, sekali kirim
+ok 15 - WA: stok kurang, status hanya milik sendiri, batas 3 tagihan
+ok 16 - isian buruk ditolak, server tetap hidup
+ok 17 - tagihan gagal memberi pesan jelas; batal saat tagihan dibuat tidak menagih pembeli
+ok 18 - laporan dan stok menipis
+ok 19 - varian punya stok dan SKU sendiri
+ok 20 - SKU belum terhubung: pesanan tertahan, lalu masuk setelah dihubungkan
+ok 21 - kabar datang terbalik: batal dulu, baru belakangan
+ok 22 - batal di marketplace melepas stok
+ok 23 - stok cadangan tidak ditampilkan di marketplace
+ok 24 - marketplace macet: gagal tercatat, dicoba lagi, lalu pulih
+ok 25 - kabar hilang ditemukan cek ulang, stok yang diubah orang dikoreksi
+ok 26 - catatan kondisi retur tidak tertimpa saat refund
+ok 27 - cookie hanya berlaku di jalur versi uji
+ok 28 - resi terputus: dilepas orang, stok terpotong sekali saja
+ok 29 - mode sandbox hanya ke alamat uji, gagal kurir tidak mengubah stok
+# tests 29
+# pass 29
+# fail 0
